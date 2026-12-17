@@ -9,11 +9,11 @@ Ukraine · Remote · **Open to Junior Frontend roles**
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge)](https://luckyfoxcode-portfolio.vercel.app/)
-[![CV](https://img.shields.io/badge/Resume_/_CV-334155?style=for-the-badge)](https://luckyfoxcode-portfolio.vercel.app/cv)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/luckyfoxcode/)
-[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge)](https://www.twitch.tv/luckyfoxcode)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge)](https://t.me/TheCodingFox)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=flat-square)](https://luckyfoxcode-portfolio.vercel.app/)
+[![CV](https://img.shields.io/badge/Resume_/_CV-334155?style=flat-square)](https://luckyfoxcode-portfolio.vercel.app/cv)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/luckyfoxcode/)
+[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=flat-square)](https://www.twitch.tv/luckyfoxcode)
+[![Telegram](https://img.shields.io/badge/TG_Channel-26A5E4?style=flat-square)](https://t.me/TheCodingFox)
 
 </div>
 
@@ -72,3 +72,12 @@ Ukraine · Remote · **Open to Junior Frontend roles**
 - Scaling **FoxSphere** — real-time features, viewer economy, and Phaser 4 overlay mechanics
 - Strengthening test coverage & CI pipelines (**Vitest**, **GitHub Actions**)
 - Looking for a remote **Junior Frontend (Vue / Nuxt / TypeScript)** team to grow with → [Get in touch](https://luckyfoxcode-portfolio.vercel.app/contact)
+
+---
+
+<div align="center">
+
+[![Twitch Status](https://img.shields.io/twitch/status/luckyfoxcode?style=flat-square&logo=twitch&logoColor=white&label=Twitch)](https://www.twitch.tv/luckyfoxcode)
+![Profile Views](https://komarev.com/ghpvc/?username=LuckyFoxCode&style=flat-square&color=10B981&label=Profile+Views)
+
+</div>
