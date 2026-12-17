@@ -2,18 +2,18 @@
 
 # 🦊 LuckyFoxCode
 
-**Serhii Shabala** · Frontend Developer · Vue 3 · Nuxt 4 · TypeScript  
+**Serhii Shabala** · Frontend Developer · Vue 3 · Nuxt 4 · TypeScript<br />
 *Building production web apps & interactive Twitch tools in public*
 
 Ukraine · Remote · **Open to Junior Frontend roles**
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://luckyfoxcode-portfolio.vercel.app/)
-[![CV](https://img.shields.io/badge/CV-Read_Resume-18181B?style=for-the-badge&logo=readthedocs&logoColor=10B981)](https://luckyfoxcode-portfolio.vercel.app/cv)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/luckyfoxcode/)
-[![Twitch](https://img.shields.io/badge/Twitch-Live_Coding-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/luckyfoxcode)
-[![Telegram](https://img.shields.io/badge/Telegram-TheCodingFox-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/TheCodingFox)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge)](https://luckyfoxcode-portfolio.vercel.app/)
+[![CV](https://img.shields.io/badge/Resume_/_CV-334155?style=for-the-badge)](https://luckyfoxcode-portfolio.vercel.app/cv)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/luckyfoxcode/)
+[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge)](https://www.twitch.tv/luckyfoxcode)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge)](https://t.me/TheCodingFox)
 
 </div>
 
@@ -58,11 +58,7 @@ Ukraine · Remote · **Open to Junior Frontend roles**
 ### 🛠️ Tech Stack
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,tailwind,pinia,vite,react,nodejs,prisma,sqlite,vitest,githubactions,git&perline=7&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,tailwind,pinia,vite,react,nodejs,prisma,sqlite,vitest,githubactions,git&perline=7&theme=light" />
-    <img src="https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,tailwind,pinia,vite,react,nodejs,prisma,sqlite,vitest,githubactions,git&perline=7" alt="Tech Stack" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,tailwind,pinia,vite,react,nodejs,prisma,sqlite,vitest,githubactions,git&perline=7" alt="Tech Stack" />
 </div>
 
 <p align="center">
